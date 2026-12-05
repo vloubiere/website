@@ -27,7 +27,7 @@ interests:
   - Grand Prix of the Fondation pour la Recherche Médicale
   - Three advanced ERC grants (2020)
   - Elected member of the French Academy of Sciences (2022)
-  - Highly Cited Researcher (Clarivate 2023)
+  - Highly Cited Researcher (Clarivate 2023 & 2026)
   - Prix Griffuel of the Fondation ARC for cancer research (2025).
 
 education:
